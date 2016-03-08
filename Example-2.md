@@ -1,4 +1,4 @@
-In the following example you will simulate a population and evolve it for 10 generations:
+In the following example you will simulate a population of size 3000 and evolve it for 10 generations. The correlation between mates is 0.
 
 
 
@@ -13,3 +13,14 @@ In the following example you will simulate a population and evolve it for 10 gen
 
 
 The file `par.pop1.info.txt` is:
+
+    3000 0 p logit 20 0
+    3000 0 p logit 20 0
+    3000 0 p logit 20 0
+    3000 0 p logit 20 0
+    3000 0 p logit 20 0
+    3000 0 p logit 20 0
+    3000 0 p logit 20 0
+    3000 0 p logit 20 0
+    3000 0 p logit 20 0
+    3000 0 p logit 20 0
