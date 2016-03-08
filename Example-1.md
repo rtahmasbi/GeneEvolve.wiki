@@ -111,8 +111,8 @@
 Then run the following command    
 
     #Run this command (change "path" to appropriate directory)
-    # you also need to unzip Recom_Map.zip
+    # you also need to download and unzip Recom_Map.zip
 
-    # /path/GeneEvolve --file_gen_info par.pop1.info.txt --file_hap_name par.pop1.hap_sample_address.txt --file_recom_map Recom.Map.b37.50KbDiff --file_cv_info cv.info --file_cvs par.pop1.cv_hap_files.txt --va 1 --ve 1 --no_output --prefix out1
+    /path/GeneEvolve --file_gen_info par.pop1.info.txt --file_hap_name par.pop1.hap_sample_address.txt --file_recom_map Recom.Map.b37.50KbDiff --file_cv_info cv.info --file_cvs par.pop1.cv_hap_files.txt --va 1 --ve 1 --no_output --prefix out1
 
 
