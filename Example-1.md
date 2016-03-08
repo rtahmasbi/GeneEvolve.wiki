@@ -1,3 +1,6 @@
+In this example, you will create genotypes and the required parameters in R.
+
+
     ##############################################################################
     # create genotypes in hap, legend, indv format
     # creating CVs
