@@ -1,4 +1,4 @@
-In the following example you will create 
+In the following example you will simulate a population and evolve it for 10 generations:
 
 
 
@@ -10,3 +10,6 @@ In the following example you will create
     --file_cvs par.pop1.cv_hap_files.txt \
     --no_output \
     --prefix out1
+
+
+The file `par.pop1.info.txt` is:
