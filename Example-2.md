@@ -2,7 +2,7 @@ In the following example, you will simulate a population of size 3000 and evolve
 
 
 
-    path/GeneEvolve \
+    /path/GeneEvolve \
     --file_gen_info par.pop1.info.txt \
     --file_hap_name par.pop1.hap_sample_address.txt \
     --file_recom_map Recom.Map.b37.50KbDiff \
