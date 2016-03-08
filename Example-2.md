@@ -1,4 +1,4 @@
-In the following example you will simulate a population of size 3000 and evolve it for 10 generations. The correlation between mates is 0.
+In the following example, you will simulate a population of size 3000 and evolve it for 10 generations. The correlation between mates is 0.
 
 
 
