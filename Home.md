@@ -1,4 +1,4 @@
 Welcome to the GeneEvolve wiki!
 
 
-[FAQ](https://github.com/rtahmasbi/GeneEvolve.wiki.git)
+[FAQ](https://github.com/rtahmasbi/GeneEvolve/wiki/FAQ)
